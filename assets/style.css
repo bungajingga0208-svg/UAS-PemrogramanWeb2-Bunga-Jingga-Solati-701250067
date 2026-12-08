@@ -1,0 +1,254 @@
+body {
+    background-color: #e8f7e8;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 15px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
+/* Banner FoodOrder */
+.hero-food {
+    background: #e8eee7;
+    border-radius: 25px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label {
+    color: #52796f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    color: #354f43;
+    font-size: 35px;
+    font-weight: 800;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    color: #68766c;
+    line-height: 1.8;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 420px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 768px) {
+    .hero-food {
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-image img {
+        height: 210px;
+    }
+}
+
+/* TEMA SOFT PINK FOODORDER */
+
+body {
+    background-color: #fff8f5;
+    color: #59434d;
+}
+
+/* Navbar */
+.navbar {
+    background: #d98eaa !important;
+}
+
+/* Banner */
+.hero-food {
+    background: #fce4ec !important;
+}
+
+.hero-content h1 {
+    color: #9b5873 !important;
+}
+
+.hero-label {
+    color: #ad647f !important;
+}
+
+/* Judul dan harga */
+h3,
+.card-title {
+    color: #9b5873 !important;
+}
+
+.text-success {
+    color: #c46f91 !important;
+}
+
+/* Kategori */
+.badge.bg-success {
+    background: #f8c8d8 !important;
+    color: #98536e !important;
+}
+
+/* Tombol */
+.btn-success {
+    background: #d98eaa !important;
+    border-color: #d98eaa !important;
+    color: white !important;
+}
+
+.btn-success:hover {
+    background: #bd6f91 !important;
+    border-color: #bd6f91 !important;
+}
+
+.btn-secondary {
+    background: #f3dce5 !important;
+    color: #98536e !important;
+}
+
+/* Input */
+.form-control:focus {
+    border-color: #d98eaa;
+    box-shadow: 0 0 0 3px rgba(217,142,170,0.2);
+}
+
+/* Footer */
+footer.bg-success {
+    background: #bd6f91 !important;
+}
+
+/* Kartu menu */
+.card {
+    background: #ffffff;
+}
+
+/* TEMA PINK UNTUK STRUK PEMBAYARAN */
+
+body {
+    background-color: #fff8f5;
+    color: #59434d;
+}
+
+/* Kartu struk */
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(190, 110, 145, 0.12) !important;
+}
+
+/* Header struk */
+.card-header.bg-success {
+    background: #d98eaa !important;
+    color: white !important;
+    padding: 30px !important;
+}
+
+.card-header h3 {
+    color: white !important;
+}
+
+/* Judul */
+.card-body h5 {
+    color: #9b5873;
+    font-weight: 600;
+}
+
+/* Tabel */
+.table thead.table-success th {
+    background: #f8c8d8 !important;
+    color: #874c65 !important;
+    border-color: #f0d5df;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table-bordered {
+    border-color: #f0d5df;
+}
+
+/* Total pembayaran */
+.card-body .text-success {
+    color: #c46f91 !important;
+}
+
+/* Tombol */
+.card-body .btn-success {
+    background: #d98eaa !important;
+    border-color: #d98eaa !important;
+}
+
+.card-body .btn-success:hover {
+    background: #bd6f91 !important;
+}
+
+.card-body .btn-secondary {
+    background: #f3dce5 !important;
+    color: #98536e !important;
+    border: none;
+}
